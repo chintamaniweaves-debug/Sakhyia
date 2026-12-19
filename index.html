@@ -6,6 +6,14 @@
     <title>Sakhyia | Launching Soon</title>
 
     <style>
+        :root{
+            color-scheme:light;
+            --page-background:#f8f4ed;
+            --text-color:#6a583e;
+            --wine:#842334;
+            --gold:#b6925a;
+        }
+
         *{
             margin:0;
             padding:0;
@@ -13,78 +21,71 @@
         }
 
         body{
-            font-family: Georgia, serif;
-            background:#f8f4ed;
-            color:#6a583e;
             min-height:100vh;
+            display:flex;
+            flex-direction:column;
+            font-family:Georgia, serif;
+            background:var(--page-background);
+            color:var(--text-color);
         }
 
         .logo-banner{
             width:100%;
-            background:#f8f4ed;
+            background:var(--page-background);
+            padding:clamp(1.25rem, 4vw, 2.5rem) 1rem 0;
             text-align:center;
-            padding:20px 0;
         }
 
         .logo-banner img{
-            width:50%;
-            max-width:1400px;
-            height:auto;
             display:block;
+            width:min(78vw, 520px);
+            height:auto;
             margin:0 auto;
+            mix-blend-mode:multiply;
         }
 
         .content{
+            flex:1;
             display:flex;
             flex-direction:column;
             justify-content:center;
             align-items:center;
             text-align:center;
-            padding:60px 20px;
+            padding:clamp(2.5rem, 7vw, 5rem) 1.5rem;
         }
 
         .coming-soon{
-            font-size:3rem;
-            color:#9c7840;
-            margin-bottom:20px;
-            letter-spacing:2px;
+            color:var(--wine);
+            font-size:clamp(2.5rem, 6vw, 4rem);
+            font-weight:normal;
+            letter-spacing:.04em;
         }
 
         .divider{
-            width:120px;
+            width:clamp(4rem, 10vw, 7.5rem);
             height:2px;
-            background:#b6925a;
-            margin:20px auto 30px;
+            margin:1.5rem auto 1.75rem;
+            background:var(--gold);
         }
 
         .tagline{
-            font-size:1.4rem;
+            margin-bottom:1.25rem;
             color:#7b5c2e;
-            margin-bottom:25px;
+            font-size:clamp(1.1rem, 2.5vw, 1.5rem);
         }
 
         .message{
-            max-width:700px;
-            font-size:1.1rem;
+            max-width:42rem;
+            color:#625d55;
+            font-size:clamp(1rem, 1.5vw, 1.125rem);
             line-height:1.8;
-            color:#666;
-        }
-
-        @media (max-width:768px){
-            .coming-soon{
-                font-size:2.2rem;
-            }
-
-            .tagline{
-                font-size:1.1rem;
-            }
         }
     </style>
 </head>
 <body>
 
     <div class="logo-banner">
-        <img src="Logo2.jpeg" alt="Sakhyia Logo">
+        <img src="./Logo2.jpeg" alt="Sakhyia Logo">
     </div>
 
     <div class="content">
