@@ -3,6 +3,16 @@ name: Deploy website
 on:
   push:
     branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      homepage:
+        description: Homepage to publish at the site root
+        required: true
+        default: home
+        type: choice
+        options:
+          - home
+          - coming-soon
 
 permissions:
   contents: read
@@ -20,10 +30,30 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare site artifact
+        env:
+          HOMEPAGE: ${{ inputs.homepage || 'home' }}
+        run: |
+          mkdir -p _site
+          cp CNAME Logo2.jpeg home.html home-styles.css home-script.js home-products.js sakhyia-craftsmanship-poster.jpg _site/
+
+          case "$HOMEPAGE" in
+            home)
+              cp home.html _site/index.html
+              ;;
+            coming-soon)
+              cp index.html _site/index.html
+              ;;
+            *)
+              echo "Unsupported homepage choice: $HOMEPAGE" >&2
+              exit 1
+              ;;
+          esac
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment

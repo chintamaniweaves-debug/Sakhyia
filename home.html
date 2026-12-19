@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sakhyia — thoughtful Indian craftsmanship, timeless textiles, jewellery and living. Traditions that bloom">
+  <meta name="theme-color" content="#f9f3e4">
+  <title>Sakhyia | Traditions that bloom</title>
+  <link rel="icon" href="Logo2.jpeg">
+  <link rel="stylesheet" href="home-styles.css">
+</head>
+<body>
+  <div class="announcement">A little world of tradition, craft and thoughtful living.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sakhyia home">
+      <img src="Logo2.jpeg" alt="Sakhyia — where traditions bloom">
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#craft">The Sakhyia Edit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-link" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A thoughtful celebration of Indian living</p>
+        <h1>Tradition, woven<br><em>into everyday.</em></h1>
+        <p class="hero-text">From the drape of a beautiful saree to the details that make a home feel yours, discover pieces rooted in craft, culture and connection.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#shop">Explore the collection</a>
+          <a class="text-link" href="#story">The story behind Sakhyia <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img class="hero-poster" src="sakhyia-craftsmanship-poster.jpg" alt="Sakhyia craftsmanship poster celebrating Indian textile traditions and the artisans who keep them alive.">
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Sakhyia brand line">
+      <p>Traditions that bloom</p>
+      <span>Thoughtfully chosen. Beautifully lived.</span>
+    </section>
+
+    <section class="section categories" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Discover Sakhyia</p>
+          <h2>Pieces for the way<br><em>you live.</em></h2>
+        </div>
+        <p class="section-description">A considered mix of Indian tradition and everyday elegance, brought together under one roof.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-sarees" href="#products" data-category-link="Sarees">
+          <span class="category-number">01</span>
+          <span class="category-name">Sarees &amp; Apparel</span>
+          <span class="category-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="category-card category-jewellery" href="#products" data-category-link="Jewellery">
+          <span class="category-number">02</span>
+          <span class="category-name">Jewellery</span>
+          <span class="category-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="category-card category-linen" href="#products" data-category-link="Home Linen">
+          <span class="category-number">03</span>
+          <span class="category-name">Home Linen</span>
+          <span class="category-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="category-card category-living" href="#products" data-category-link="Home Décor">
+          <span class="category-number">04</span>
+          <span class="category-name">Home Décor &amp; Living</span>
+          <span class="category-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section product-section" id="products">
+      <div class="section-heading product-heading">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>Find something<br><em>to fall in love with.</em></h2>
+        </div>
+        <p class="section-description">Explore our latest finds. Each piece is selected with care, with its own story to tell.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter products">
+        <button class="filter active" type="button" data-filter="All" aria-pressed="true">All pieces</button>
+        <button class="filter" type="button" data-filter="Sarees" aria-pressed="false">Sarees</button>
+        <button class="filter" type="button" data-filter="Jewellery" aria-pressed="false">Jewellery</button>
+        <button class="filter" type="button" data-filter="Home Linen" aria-pressed="false">Home linen</button>
+        <button class="filter" type="button" data-filter="Home Décor" aria-pressed="false">Home décor</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="catalogue-note">Product availability and prices are confirmed at the time of enquiry.</p>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image" role="img" aria-label="A warm crimson and gold colour study inspired by Indian textiles">
+        <p class="story-image-caption">A shared love for things made with meaning.</p>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">A story that began with friendship</p>
+        <h2>Five friends.<br><em>One shared feeling.</em></h2>
+        <p>Sakhyia grew from a friendship and a shared appreciation for the beauty of Indian traditions. We wanted to bring together the things we love to wear, gift and live with—thoughtful pieces that carry a sense of story.</p>
+        <p>Our edit brings together textiles, jewellery and home-living finds, celebrating craftsmanship in a way that feels warm, contemporary and timeless.</p>
+        <a class="text-link" href="#contact">Get to know us <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section craft-section" id="craft">
+      <p class="eyebrow">The Sakhyia edit</p>
+      <h2>Rooted in heritage.<br><em>Chosen for today.</em></h2>
+      <div class="craft-points">
+        <article>
+          <span>01</span>
+          <h3>Craft with character</h3>
+          <p>We look for details, techniques and finishes that give every piece its own personality.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Tradition, reimagined</h3>
+          <p>Indian influences meet a quieter, contemporary sensibility for everyday living.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Thoughtful choices</h3>
+          <p>A curated selection made to be worn, shared, gifted and treasured.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">Stay connected</p>
+      <h2>We would love to<br><em>hear from you.</em></h2>
+      <p>Questions about a piece, a collaboration or your order? Get in touch with us.</p>
+      <div class="contact-actions">
+        <a class="button button-light" id="whatsappLink" href="#contact">Message us on WhatsApp</a>
+        <a class="button button-outline" id="instagramLink" href="#contact" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+      <p class="contact-small">You can also reach us at <a id="emailLink" href="mailto:info@sakhyia.com">info@sakhyia.com</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#home" aria-label="Sakhyia home">
+      <img src="Logo2.jpeg" alt="SAKHYIA logo">
+    </a>
+    <p>Traditions that bloom</p>
+    <span>© <span id="year"></span> Sakhyia. All rights reserved.</span>
+  </footer>
+
+  <dialog class="product-dialog" id="productDialog" aria-label="Product details">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close product details">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="home-products.js"></script>
+  <script src="home-script.js"></script>
+</body>
+</html>

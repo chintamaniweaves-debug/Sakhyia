@@ -6,12 +6,15 @@
     <title>Sakhyia | Launching Soon</title>
 
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Open+Sans:wght@400;500;600&display=swap');
+
         :root{
             color-scheme:light;
-            --page-background:#f8f4ed;
-            --text-color:#6a583e;
-            --wine:#842334;
-            --gold:#b6925a;
+            --page-background:#f9f3e4;
+            --text-color:#29201d;
+            --wine:#491016;
+            --gold:#c5a46d;
+            --warm-brown:#704b45;
         }
 
         *{
@@ -24,7 +27,7 @@
             min-height:100vh;
             display:flex;
             flex-direction:column;
-            font-family:Georgia, serif;
+            font-family:'Open Sans', Arial, sans-serif;
             background:var(--page-background);
             color:var(--text-color);
         }
@@ -56,6 +59,7 @@
 
         .coming-soon{
             color:var(--wine);
+            font-family:'Cinzel', Georgia, serif;
             font-size:clamp(2.5rem, 6vw, 4rem);
             font-weight:normal;
             letter-spacing:.04em;
@@ -70,15 +74,32 @@
 
         .tagline{
             margin-bottom:1.25rem;
-            color:#7b5c2e;
+            color:var(--warm-brown);
+            font-family:'Cormorant Garamond', Georgia, serif;
             font-size:clamp(1.1rem, 2.5vw, 1.5rem);
         }
 
         .message{
             max-width:42rem;
-            color:#625d55;
+            color:#715f57;
             font-size:clamp(1rem, 1.5vw, 1.125rem);
             line-height:1.8;
+        }
+
+        .craft-poster{
+            width:min(100%, 360px);
+            margin:clamp(2rem, 5vw, 3rem) auto 0;
+        }
+
+        .craft-poster img{
+            display:block;
+            width:100%;
+            height:auto;
+            margin:0 auto;
+            object-fit:contain;
+            border:1px solid color-mix(in srgb, var(--gold) 45%, var(--page-background));
+            border-radius:3px;
+            box-shadow:0 18px 40px rgb(73 16 22 / 12%);
         }
     </style>
 </head>
@@ -94,7 +115,7 @@
         <div class="divider"></div>
 
         <p class="tagline">
-            Woven in Friendship, Where Traditions Bloom.
+            Traditions that bloom.
         </p>
 
         <p class="message">
@@ -102,6 +123,10 @@
             a beautiful experience that celebrates tradition, friendship,
             and timeless elegance. Stay tuned for our official launch.
         </p>
+
+        <figure class="craft-poster">
+            <img src="./sakhyia-craftsmanship-poster.jpg" alt="Sakhyia craftsmanship poster celebrating Indian textile traditions and the artisans who keep them alive.">
+        </figure>
     </div>
 
 </body>
